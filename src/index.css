@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+:root,
+.dark {
+  --theme-bg: #050508;
+  --theme-surface: #0B0B12;
+  --theme-surface-alt: #101018;
+  --theme-champagne: #C5A572;
+  --theme-gold: #C5A572;
+  --theme-gold-light: #E5C995;
+  --theme-violet: #A020F0;
+  --theme-purple: #8000D7;
+  --theme-magenta: #D946EF;
+  --theme-violet-soft: #BC72FF;
+  --theme-text: #FFFFFF;
+  --theme-text-light: #D0D0D8;
+  --theme-text-muted: #92929E;
+  --theme-border: rgba(255, 255, 255, 0.09);
+  --theme-border-dark: #1B1B25;
+  --theme-card: #0B0B12;
+  --theme-glass: rgba(5, 5, 8, 0.88);
+  --theme-input: #101018;
+  --theme-black-50: rgba(5, 5, 8, 0.78);
+  --theme-white-02: rgba(160, 32, 240, 0.06);
+  --theme-white-03: rgba(160, 32, 240, 0.12);
+  --theme-white-04: rgba(255, 255, 255, 0.08);
+  --theme-footer-bg: #050508;
+  --theme-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.75);
+}
+
+@theme {
+  --color-theme-bg: var(--theme-bg);
+  --color-theme-surface: var(--theme-surface);
+  --color-theme-champagne: var(--theme-champagne);
+  --color-theme-gold: var(--theme-gold);
+  --color-theme-text: var(--theme-text);
+  --color-theme-text-muted: var(--theme-text-muted);
+  --color-theme-border: var(--theme-border);
+  --color-theme-card: var(--theme-card);
+  --color-theme-glass: var(--theme-glass);
+  --color-theme-input: var(--theme-input);
+  --color-theme-black-50: var(--theme-black-50);
+  --color-theme-white-02: var(--theme-white-02);
+  --color-theme-white-03: var(--theme-white-03);
+  --color-theme-white-04: var(--theme-white-04);
+  --color-theme-footer-bg: var(--theme-footer-bg);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050508;
+    color: #FFFFFF;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  body {
+    background-color: #050508;
+    color: #FFFFFF;
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: 'Cormorant Garamond', 'Bodoni Moda', Georgia, serif;
+  }
+  .font-editorial {
+    font-family: 'Bodoni Moda', 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-sans {
+    font-family: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .editorial-shadow {
+    box-shadow: var(--theme-shadow);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Obsidian + Electric Violet Luxury Components */
+  .btn-violet-glow {
+    background: linear-gradient(135deg, #A020F0 0%, #8000D7 65%, #D946EF 100%);
+    color: #FFFFFF;
+    box-shadow: 0 0 24px -4px rgba(160, 32, 240, 0.55);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease, opacity 0.25s ease;
+  }
+
+  .btn-violet-glow:hover:not(:disabled) {
+    filter: brightness(1.08);
+    box-shadow: 0 0 32px -2px rgba(217, 70, 239, 0.65);
+    transform: translateY(-1px);
+  }
+
+  .btn-violet-glow:active:not(:disabled) {
+    transform: scale(0.985);
+  }
+
+  .btn-violet-glow:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+
+  .card-obsidian {
+    background-color: #0B0B12;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 14px 36px -14px rgba(0, 0, 0, 0.7);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.35s ease,
+      box-shadow 0.35s ease;
+  }
+
+  .card-obsidian:hover {
+    transform: translateY(-4px);
+    border-color: rgba(160, 32, 240, 0.55);
+    box-shadow: 0 20px 44px -14px rgba(160, 32, 240, 0.28);
+  }
+
+  .ambient-violet-silk {
+    background:
+      radial-gradient(ellipse 68% 58% at 22% 85%, rgba(160, 32, 240, 0.24), transparent 65%),
+      radial-gradient(ellipse 55% 48% at 78% 18%, rgba(217, 70, 239, 0.14), transparent 60%),
+      radial-gradient(ellipse 80% 70% at 50% 50%, rgba(128, 0, 215, 0.12), #050508 78%),
+      #050508;
+  }
+}
+
+/* Material symbols font settings */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "bien SOPORTE 190 JHARPE 12",
+  "description": "Alta Costura \u0026 Elegancia - Boutique de vestidos de gala, vestidos importados y moda femenina con atención personalizada y comprobante digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
